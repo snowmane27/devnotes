@@ -1,0 +1,2 @@
+# devnotes
+notes of dev
